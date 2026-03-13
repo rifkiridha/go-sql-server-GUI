@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none">
+  <rect width="1440" height="900" rx="28" fill="#E9E0CE"/>
+  <rect x="22" y="22" width="1396" height="106" rx="24" fill="#F8F3EA" stroke="#D8CFBE"/>
+  <text x="52" y="66" fill="#15766F" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">LOCAL SQL WORKBENCH</text>
+  <text x="52" y="103" fill="#222838" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700">Go SQL Server GUI</text>
+  <rect x="1226" y="44" width="150" height="42" rx="21" fill="#F0ECE4" stroke="#D8CFBE"/>
+  <text x="1272" y="71" fill="#4C596C" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">Ready</text>
+
+  <rect x="22" y="150" width="1396" height="126" rx="24" fill="#F8F3EA" stroke="#D8CFBE"/>
+  <text x="50" y="186" fill="#5E6778" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6">CONNECTION</text>
+  <rect x="50" y="210" width="290" height="50" rx="18" fill="#F2F0EC" stroke="#CFD4DA"/>
+  <text x="74" y="241" fill="#2A3140" font-family="Segoe UI, Arial, sans-serif" font-size="18">SalesDemo@sql-lab-01 (connected)</text>
+  <path d="M316 230L324 238L332 230" stroke="#2A3140" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="356" y="216" width="118" height="44" rx="22" fill="#15766F"/>
+  <text x="394" y="244" fill="#F7FBFA" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Connect</text>
+  <rect x="488" y="216" width="138" height="44" rx="22" fill="#F0ECE4" stroke="#D8CFBE"/>
+  <text x="528" y="244" fill="#2A3140" font-family="Segoe UI, Arial, sans-serif" font-size="17">Disconnect</text>
+  <rect x="642" y="216" width="162" height="44" rx="22" fill="#F0ECE4" stroke="#D8CFBE"/>
+  <text x="678" y="244" fill="#2A3140" font-family="Segoe UI, Arial, sans-serif" font-size="17">Refresh Explorer</text>
+  <rect x="818" y="216" width="150" height="44" rx="22" fill="#F0ECE4" stroke="#D8CFBE"/>
+  <text x="857" y="244" fill="#2A3140" font-family="Segoe UI, Arial, sans-serif" font-size="17">Config Window</text>
+  <text x="50" y="246" opacity="0">.</text>
+  <text x="50" y="308" fill="#5E6778" font-family="Segoe UI, Arial, sans-serif" font-size="16">SalesDemo@sql-lab-01 [connected] server=sql-lab-01.internal; database=SalesDemo; port=1433; user=demo_user; encrypt=disable</text>
+
+  <rect x="22" y="300" width="310" height="500" rx="24" fill="#F8F3EA" stroke="#D8CFBE"/>
+  <text x="48" y="338" fill="#15766F" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">OBJECTS</text>
+  <text x="48" y="392" fill="#222838" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">Object Explorer</text>
+  <text x="48" y="442" fill="#5E6778" font-family="Segoe UI, Arial, sans-serif" font-size="18">SalesDemo / app</text>
+  <rect x="48" y="466" width="258" height="232" rx="20" fill="#F3F0EA" stroke="#D9D0C2"/>
+  <text x="68" y="502" fill="#2A3140" font-family="Consolas, monospace" font-size="18" font-weight="700">Tables</text>
+  <rect x="66" y="522" width="220" height="34" rx="12" fill="#E4F1EE" stroke="#95C7BE"/>
+  <text x="82" y="544" fill="#146862" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">InvoiceLedger</text>
+  <rect x="66" y="566" width="220" height="34" rx="12" fill="#F9F6F0"/>
+  <text x="82" y="588" fill="#2A3140" font-family="Segoe UI, Arial, sans-serif" font-size="16">PaymentBatch</text>
+  <rect x="66" y="610" width="220" height="34" rx="12" fill="#F9F6F0"/>
+  <text x="82" y="632" fill="#2A3140" font-family="Segoe UI, Arial, sans-serif" font-size="16">ApiClients</text>
+  <rect x="48" y="718" width="258" height="48" rx="20" fill="#F0ECE4" stroke="#D8CFBE"/>
+  <text x="118" y="748" fill="#8A8F99" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Insert Template</text>
+
+  <rect x="356" y="300" width="1062" height="198" rx="24" fill="#F8F3EA" stroke="#D8CFBE"/>
+  <text x="382" y="338" fill="#15766F" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">EDITOR</text>
+  <text x="382" y="392" fill="#222838" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">Query Window</text>
+  <text x="956" y="338" fill="#5E6778" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6">MODE</text>
+  <rect x="956" y="352" width="154" height="46" rx="18" fill="#F2F0EC" stroke="#CFD4DA"/>
+  <text x="982" y="382" fill="#2A3140" font-family="Segoe UI, Arial, sans-serif" font-size="18">auto</text>
+  <text x="1132" y="338" fill="#5E6778" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6">TIMEOUT (SEC)</text>
+  <rect x="1132" y="352" width="198" height="46" rx="18" fill="#F2F0EC" stroke="#CFD4DA"/>
+  <text x="1158" y="382" fill="#2A3140" font-family="Segoe UI, Arial, sans-serif" font-size="18">30</text>
+  <rect x="1344" y="360" width="58" height="42" rx="21" fill="#15766F"/>
+  <text x="1362" y="387" fill="#F7FBFA" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Run</text>
+  <rect x="382" y="414" width="1020" height="58" rx="18" fill="#F3F2F4" stroke="#D1D5DB"/>
+  <text x="400" y="448" fill="#303744" font-family="Consolas, monospace" font-size="17">SELECT * FROM SalesDemo..InvoiceLedger</text>
+
+  <rect x="356" y="522" width="1062" height="278" rx="24" fill="#F8F3EA" stroke="#D8CFBE"/>
+  <text x="382" y="560" fill="#15766F" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">OUTPUT</text>
+  <text x="382" y="594" fill="#222838" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Result Window</text>
+  <rect x="382" y="614" width="108" height="40" rx="20" fill="#E4F1EE" stroke="#95C7BE"/>
+  <text x="412" y="640" fill="#146862" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Result 1</text>
+  <rect x="500" y="614" width="112" height="40" rx="20" fill="#F0ECE4" stroke="#D8CFBE"/>
+  <text x="532" y="640" fill="#2A3140" font-family="Segoe UI, Arial, sans-serif" font-size="16">Summary</text>
+  <rect x="624" y="614" width="112" height="40" rx="20" fill="#F0ECE4" stroke="#D8CFBE"/>
+  <text x="656" y="640" fill="#2A3140" font-family="Segoe UI, Arial, sans-serif" font-size="16">Messages</text>
+  <rect x="382" y="672" width="1020" height="104" rx="16" fill="#FBFAF6" stroke="#D8CFBE"/>
+  <rect x="382" y="672" width="1020" height="30" rx="16" fill="#EEE8DB"/>
+  <text x="398" y="692" fill="#101828" font-family="Consolas, monospace" font-size="16" font-weight="700">#   OrderID  RefNo     CustomerID  InvoiceNo   PaidTotal   BalanceDue</text>
+  <text x="398" y="722" fill="#303744" font-family="Consolas, monospace" font-size="15">1   1001     REF-001   CUST-001    INV-2401    1250.00     0.00</text>
+  <text x="398" y="742" fill="#303744" font-family="Consolas, monospace" font-size="15">2   1002     REF-002   CUST-014    INV-2402    980.00      120.00</text>
+  <text x="398" y="762" fill="#303744" font-family="Consolas, monospace" font-size="15">3   1003     REF-003   CUST-087    INV-2403    640.00      45.00</text>
+  <rect x="398" y="780" width="804" height="8" rx="4" fill="#8E9095"/>
+  <rect x="1386" y="684" width="8" height="86" rx="4" fill="#8E9095"/>
+
+  <rect x="22" y="822" width="1396" height="56" rx="18" fill="#F8F3EA" stroke="#D8CFBE"/>
+  <text x="42" y="856" fill="#5E6778" font-family="Segoe UI, Arial, sans-serif" font-size="18">Finished running SQL on SalesDemo@sql-lab-01.</text>
+  <text x="1168" y="856" fill="#15766F" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Created by rifkiridha</text>
+</svg>

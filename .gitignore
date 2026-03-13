@@ -1,0 +1,20 @@
+# Local connection and environment files
+.env
+.env.*
+*.local
+connections.json
+query.log
+
+# Build and test artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/

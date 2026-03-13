@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Go SQL Server GUI</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="hero panel">
+      <div>
+        <p class="eyebrow">Local SQL Workbench</p>
+        <h1>Go SQL Server GUI</h1>
+        <p class="hero-copy">A browser-based GUI built from the original `go-query` runner, now with saved connections, object explorer, query editor, and result tabs.</p>
+      </div>
+      <div class="hero-badge" id="statusBadge">Ready</div>
+    </header>
+
+    <section class="toolbar panel">
+      <div class="toolbar-row">
+        <label class="field compact">
+          <span>Connection</span>
+          <select id="connectionSelect"></select>
+        </label>
+        <button id="connectButton" class="primary">Connect</button>
+        <button id="disconnectButton">Disconnect</button>
+        <button id="refreshExplorerButton">Refresh Explorer</button>
+        <button id="manageButton">Config Window</button>
+      </div>
+      <div class="connection-info" id="connectionInfo">No saved connections.</div>
+    </section>
+
+    <main class="workspace">
+      <aside class="panel explorer-panel">
+        <div class="window-header">
+          <div>
+            <p class="eyebrow">Objects</p>
+            <h2>Object Explorer</h2>
+          </div>
+        </div>
+        <p class="subtle" id="explorerState">No explorer loaded.</p>
+        <div class="explorer-tree empty-state" id="objectExplorer">Select a connection to load objects.</div>
+        <button id="insertTemplateButton" class="ghost" disabled>Insert Template</button>
+        <p class="hint" id="explorerHint">Select a table, view, or procedure to enable template insertion.</p>
+      </aside>
+
+      <section class="right-column">
+        <section class="panel query-panel">
+          <div class="window-header">
+            <div>
+              <p class="eyebrow">Editor</p>
+              <h2>Query Window</h2>
+            </div>
+            <div class="query-actions">
+              <label class="field compact">
+                <span>Mode</span>
+                <select id="modeSelect">
+                  <option value="auto">auto</option>
+                  <option value="query">query</option>
+                  <option value="exec">exec</option>
+                </select>
+              </label>
+              <label class="field compact narrow">
+                <span>Timeout (sec)</span>
+                <input id="timeoutInput" type="number" min="1" value="30">
+              </label>
+              <button id="runButton" class="primary">Run</button>
+            </div>
+          </div>
+          <textarea id="queryEditor" spellcheck="false" placeholder="Write SQL here. Use the object explorer to insert SELECT or EXEC templates."></textarea>
+        </section>
+
+        <section class="panel results-panel">
+          <div class="window-header">
+            <div>
+              <p class="eyebrow">Output</p>
+              <h2>Result Window</h2>
+            </div>
+          </div>
+          <div class="tabs" id="resultTabs"></div>
+          <div class="result-content empty-state" id="resultContent">Run a query to see results.</div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer panel">
+      <span id="statusLine">Ready.</span>
+      <span class="footer-credit">
+        Created by:
+        <a href="https://github.com/rifkiridha" target="_blank" rel="noreferrer">rifkiridha</a>
+      </span>
+    </footer>
+  </div>
+
+  <div class="modal hidden" id="configModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card panel">
+      <div class="window-header">
+        <div>
+          <p class="eyebrow">Connections</p>
+          <h2>Config Window</h2>
+        </div>
+        <button id="closeModalButton">Close</button>
+      </div>
+
+      <div class="modal-body">
+        <aside class="profile-list-panel">
+          <button id="newProfileButton" class="ghost">New Profile</button>
+          <div class="profile-list" id="profileList"></div>
+        </aside>
+
+        <section class="config-form-panel">
+          <div class="form-grid">
+            <label class="field">
+              <span>Name</span>
+              <input id="profileName" type="text">
+            </label>
+            <label class="field wide">
+              <span>Env Path</span>
+              <input id="envPath" type="text">
+            </label>
+            <label class="field">
+              <span>Server</span>
+              <input id="server" type="text">
+            </label>
+            <label class="field">
+              <span>Port</span>
+              <input id="port" type="number" min="1" value="1433">
+            </label>
+            <label class="field">
+              <span>Database</span>
+              <input id="database" type="text">
+            </label>
+            <label class="field">
+              <span>User</span>
+              <input id="user" type="text">
+            </label>
+            <label class="field">
+              <span>Password</span>
+              <input id="password" type="password">
+            </label>
+            <label class="field">
+              <span>Encrypt</span>
+              <select id="encrypt">
+                <option value="disable">disable</option>
+                <option value="false">false</option>
+                <option value="true">true</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Timeout (sec)</span>
+              <input id="profileTimeout" type="number" min="1" value="30">
+            </label>
+          </div>
+
+          <div class="modal-actions">
+            <button id="importEnvButton">Import .env</button>
+            <button id="saveProfileButton">Save</button>
+            <button id="deleteProfileButton" class="danger">Delete</button>
+            <button id="connectProfileButton" class="primary">Save &amp; Connect</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>
