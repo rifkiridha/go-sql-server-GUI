@@ -12,7 +12,7 @@ Browser-based SQL Server GUI built from the `go-query` execution flow.
 - Result window with result-set tabs, summary, and messages
 - Config window for saving multiple SQL Server connections
 - Object explorer for schemas, tables, views, and procedures
-- `.env` import compatible with the original `go-query` BRIVA format
+- `.env` import compatible
 
 ## Run
 
